@@ -10,8 +10,7 @@
 
 Suppresses the arm swing during falling attacks.
 
-* Default: ON (Lock).
 * **Temporary Toggle Key (Left Shift)**: Temporarily inverts the setting while held (configurable).
   
 ---
-[ **Home** ](Home) >> [ Hot Swap ](Hotswap)
+[ **Home** ](Home) >> [ Hot Swap ](DuringFallingAttacks)
