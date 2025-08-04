@@ -30,13 +30,16 @@ These are referenced in the documentation but are not mandatory:
 * **Ender Pearls**
 
 ---
-Next [ **>> Attack Assist** ](AttackAssist)
+Next [ >> Attack Assist ](AttackAssist)
 
 
 
-Next [ **>> Hot Swap** ](Hotswap)  
-Back [ **<< Attack Assist** ](AttackAssist)  
+template
+Next [ >> Hot Swap ](Hotswap)  
+Back [ << Attack Assist ](AttackAssist)  
 [ **Home** ](Home)
+
+
 
 [ **Hot Swap** ](AttackAssist)  
 [ **Aim Assist** ](AttackAssist)  
