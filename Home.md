@@ -31,4 +31,16 @@ These are referenced in the documentation but are not mandatory:
 
 ---
 ## Pages
-[- Attack Assist -](Attack.md)
+[ **Attack Assist** ](Attack.md)  
+[ **Hot Swap** ](Attack.md)  
+[ **Aim Assist** ](Attack.md)  
+[ **Jump Assist** ](Attack.md)  
+[ **Elytra Extensions** ](Attack.md)  
+[ **Item Use Tweaks** ](Attack.md)  
+[ **Slot Configuration** ](Attack.md)  
+[ **Recon Camera** ](Attack.md)  
+[ **Target Marker** ](Attack.md)  
+[ **Others** ](Attack.md)  
+[ **Tips and Tricks** ](Attack.md)  
+[ **Config Screen** ](Attack.md)  
+[ **Archives** ](Attack.md)  
