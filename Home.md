@@ -30,17 +30,18 @@ These are referenced in the documentation but are not mandatory:
 * **Ender Pearls**
 
 ---
-## Pages
-[ **Attack Assist** ](Attack.md)  
-[ **Hot Swap** ](Attack.md)  
-[ **Aim Assist** ](Attack.md)  
-[ **Jump Assist** ](Attack.md)  
-[ **Elytra Extensions** ](Attack.md)  
-[ **Item Use Tweaks** ](Attack.md)  
-[ **Slot Configuration** ](Attack.md)  
-[ **Recon Camera** ](Attack.md)  
-[ **Target Marker** ](Attack.md)  
-[ **Others** ](Attack.md)  
-[ **Tips and Tricks** ](Attack.md)  
-[ **Config Screen** ](Attack.md)  
-[ **Archives** ](Attack.md)  
+Next [ **Attack Assist** ](AttackAssist.md)
+
+
+[ **Hot Swap** ](AttackAssist.md)  
+[ **Aim Assist** ](AttackAssist.md)  
+[ **Jump Assist** ](AttackAssist.md)  
+[ **Elytra Extensions** ](AttackAssist.md)  
+[ **Item Use Tweaks** ](AttackAssist.md)  
+[ **Slot Configuration** ](AttackAssist.md)  
+[ **Recon Camera** ](AttackAssist.md)  
+[ **Target Marker** ](AttackAssist.md)  
+[ **Others** ](AttackAssist.md)  
+[ **Tips and Tricks** ](AttackAssist.md)  
+[ **Config Screen** ](AttackAssist.md)  
+[ **Archives** ](AttackAssist.md)  
