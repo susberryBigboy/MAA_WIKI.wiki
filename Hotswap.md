@@ -25,6 +25,4 @@
 * Threshold height and fall-speed difference tolerance are configurable.
 
 ---
-Next [ >> Hot Swap ](Hotswap)  
-Back [ << Attack Assist ](AttackAssist)  
-[ **Home** ](Home)
+[ Attack Assist << ](AttackAssist) - [ **Home** ](Home) - [ >> Hot Swap ](Hotswap)

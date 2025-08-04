@@ -34,10 +34,10 @@ Next [ >> Attack Assist ](AttackAssist)
 
 
 
-template
-Next [ >> Hot Swap ](Hotswap)  
-Back [ << Attack Assist ](AttackAssist)  
-[ **Home** ](Home)
+
+[ Attack Assist << ](AttackAssist) - [ **Home** ](Home) - [ >> Hot Swap ](Hotswap)
+
+
 
 
 
