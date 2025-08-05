@@ -36,9 +36,9 @@ Select Toggle in the settings screen.
 **Reference value:**  
 Jump from a stationary state. Jump spam ON  
 
-With / without elytra (unit: blocks)  
+With / without elytra \(unit: blocks)  
 High - approx. 27 / approx. 11  
 Low - approx. 15 / approx. 8  
 
 ---
-[ Aim Assist ](03-AimAssist) << [ **Home** ](Home) >> [ Elytra Extensions ](05-ElytraExtensions)
+[Aim Assist](03-AimAssist) << [**Home**](Home) >> [Elytra Extensions](05-ElytraExtensions)

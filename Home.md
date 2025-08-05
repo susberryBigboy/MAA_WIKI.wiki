@@ -35,7 +35,7 @@ Next [ >> Attack Assist ](01-AttackAssist)
 
 
 
-[ Attack Assist ](01-AttackAssist) << [ **Home** ](Home) >> [ During Falling Attacks ](02-DuringFallingAttacks)
+[Attack Assist](01-AttackAssist) << [**Home**](Home) >> [During Falling Attacks](02-DuringFallingAttacks)
 
 
 

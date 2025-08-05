@@ -2,7 +2,7 @@
 
 ### \[New] Jump Spam
 
-**(With Elytra Equipped, Wind Charge in Hand)**
+**\(With Elytra Equipped, Wind Charge in Hand)**
 **\[Hold Jump + Hold Ctrl]**
 
 * Helps gain altitude before transitioning into flight.
@@ -16,20 +16,24 @@
 
 ### Rocket Blitz
 
-**(While Flying)**
+**\(While Flying)**
 **\[Space + Right Click]**
 
 * Uses a rocket from the hotbar or offhand when pressing Space + Right Click.
 * Automatically selects rockets in the hotbar.
-* Space Key(trigger) is configurable.
+* Space Key\(trigger) is configurable.
 
 ### Elytra Boost
 
-**(While Flying, Wind Charge in Hand)**
+**\(While Flying, Wind Charge in Hand)**
 **\[Hold Jump]**
 
 * When close to the ground, throws a Wind Charge to boost upward.
 * The reflection angle is configurable.
 
+### Custom Crosshairs while wearing elytra
+
+* Crosshairs change when wearing elytra.
+
 ---
-[ Jump Assist ](04-JumpAssist) << [ **Home** ](Home) >> [ Item Use Tweaks ](06-ItemUseTweaks)
+[Jump Assist](04-JumpAssist) << [**Home**](Home) >> [Item Use Tweaks](06-ItemUseTweaks)

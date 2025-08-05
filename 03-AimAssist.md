@@ -14,7 +14,7 @@ Target entity types can be selected in the settings. This affects:
 
 *Note: This does not affect attack eligibility.*
 
-You can hide the marker even if auto-aim is enabled.  
+You can hide the marker even if auto-aim is enabled.
 
 ### Legacy Aim Mode
 
@@ -25,4 +25,4 @@ This works the same as the aim assist used in ver1.x.
 Can be changed in the settings screen.
 
 ---
-[ During Falling Attacks ](02-DuringFallingAttacks) << [ **Home** ](Home) >> [ Aim Assist ](03-AimAssist)
+[During Falling Attacks](02-DuringFallingAttacks) << [**Home**](Home) >> [Jump Assist](04-JumpAssist)

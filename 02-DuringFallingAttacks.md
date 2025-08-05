@@ -23,7 +23,7 @@
 
 ### Snapback
 
-**(While Airborne)**
+**\(While Airborne)**
 
 * If the player is **at a height above a configurable threshold** and is **falling slower than the target**, the Breach Mace is used.
 * Especially useful when the Breach Mace lacks Wind Burst, but the Density Mace has it.
@@ -32,7 +32,7 @@
 
 ### Double Tap
 
-**(While flying) (Hold attack button)**
+**\(While flying) \(Hold attack button)**
 1. Attack with elytra on
 2. elytra -> chestplate
 3. Primary mace attack
@@ -45,10 +45,10 @@
 * If particles are generated when you press the attack button, the falling speed requirement is met.  
 
 ### Auto Rewear
-(After Double Tap)  
+\(After Double Tap)  
 * After a double tap, your elytra will be removed, but will automatically rewear after an attack.
 * If you are already wearing elytra before this function is executed, it will not be executed.
-* You can turn this feature on/off with the [M] key during gameplay, or change the tick time it takes to rewear after an attack in the settings screen.  
+* You can turn this feature on/off with the \[M] key during gameplay, or change the tick time it takes to rewear after an attack in the settings screen.  
 
 ### Shield Draining  
 
@@ -56,7 +56,7 @@
 * Requires a speed equivalent to the speed of a two-block fall.
 * Decreases the shield's durability by a large amount.
 
-(Required) Stun Slam: On , Shield Draining: On
+\(Required) Stun Slam: On , Shield Draining: On
 
 ---
-[ Attack Assist ](01-AttackAssist) << [ **Home** ](Home) >> [ Aim Assist ](03-AimAssist)
+[Attack Assist](01-AttackAssist) << [**Home**](Home) >> [Aim Assist](03-AimAssist)
