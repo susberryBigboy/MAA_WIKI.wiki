@@ -30,7 +30,7 @@ These are referenced in the documentation but are not mandatory:
 * **Ender Pearls**
 
 ---
-Next [ >> Attack Assist ](01-AttackAssist)
+Next >> [Attack Assist](01-AttackAssist)
 
 ### Archives
 [v1.2.5](51-ver1x) / [v2.0](52-ver2x) / [v3.0](53-ver3)
