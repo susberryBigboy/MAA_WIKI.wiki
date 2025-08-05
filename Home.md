@@ -30,26 +30,26 @@ These are referenced in the documentation but are not mandatory:
 * **Ender Pearls**
 
 ---
-Next [ >> Attack Assist ](AttackAssist)
+Next [ >> Attack Assist ](01-AttackAssist)
 
 
 
 
-[ Attack Assist ](AttackAssist) << [ **Home** ](Home) >> [ Hot Swap ](DuringFallingAttacks)
+[ Attack Assist ](01-AttackAssist) << [ **Home** ](Home) >> [ During Falling Attacks ](02-DuringFallingAttacks)
 
 
 
 
 
-[ **Hot Swap** ](AttackAssist)  
-[ **Aim Assist** ](AttackAssist)  
-[ **Jump Assist** ](AttackAssist)  
-[ **Elytra Extensions** ](AttackAssist)  
-[ **Item Use Tweaks** ](AttackAssist)  
-[ **Slot Configuration** ](AttackAssist)  
-[ **Recon Camera** ](AttackAssist)  
-[ **Target Marker** ](AttackAssist)  
-[ **Others** ](AttackAssist)  
-[ **Tips and Tricks** ](AttackAssist)  
-[ **Config Screen** ](AttackAssist)  
-[ **Archives** ](AttackAssist)  
+[ **HDuring Falling Attacks** ](01-AttackAssist)  
+[ **Aim Assist** ](01-AttackAssist)  
+[ **Jump Assist** ](01-AttackAssist)  
+[ **Elytra Extensions** ](01-AttackAssist)  
+[ **Item Use Tweaks** ](01-AttackAssist)  
+[ **Slot Configuration** ](01-AttackAssist)  
+[ **Recon Camera** ](01-AttackAssist)  
+[ **Target Marker** ](01-AttackAssist)  
+[ **Others** ](01-AttackAssist)  
+[ **Tips and Tricks** ](01-AttackAssist)  
+[ **Config Screen** ](01-AttackAssist)  
+[ **Archives** ](01-AttackAssist)  

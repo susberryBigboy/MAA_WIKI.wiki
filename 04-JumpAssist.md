@@ -41,4 +41,4 @@ High - approx. 27 / approx. 11
 Low - approx. 15 / approx. 8  
 
 ---
-[ During Falling Attacks ](DuringFallingAttacks) << [ **Home** ](Home) >> [ Elytra Extensions ](ElytraExtensions)
+[ Aim Assist ](03-AimAssist) << [ **Home** ](Home) >> [ Elytra Extensions ](05-ElytraExtensions)

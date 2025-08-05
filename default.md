@@ -1,7 +1,7 @@
 Welcome to the Mace Attack Assistance wiki!
 
 ## Pages
-- [Attack](AttackAssist.md)
+- [Attack](01-AttackAssist.md)
 
 # Mace Attack Assistance 3.0
 

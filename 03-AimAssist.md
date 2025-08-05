@@ -25,4 +25,4 @@ This works the same as the aim assist used in ver1.x.
 Can be changed in the settings screen.
 
 ---
-[ During Falling Attacks ](DuringFallingAttacks) << [ **Home** ](Home) >> [ Hot Swap ](DuringFallingAttacks)
+[ During Falling Attacks ](02-DuringFallingAttacks) << [ **Home** ](Home) >> [ Aim Assist ](03-AimAssist)

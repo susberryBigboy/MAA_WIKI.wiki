@@ -1,39 +1,6 @@
 
 
-## Elytra Extensions
 
-### \[New] Jump Spam
-
-**(With Elytra Equipped, Wind Charge in Hand)**
-**\[Hold Jump + Hold Ctrl]**
-
-* Helps gain altitude before transitioning into flight.
-
-### \[New] Toggle Elytra
-
-**\[R]**
-
-* Swaps between Elytra and Chestplate.
-* If one is missing, swaps with an empty slot. Does nothing if both are missing.
-
-### \[New] Rocket Blitz
-
-**(While Flying)**
-**\[Space + Right Click]**
-
-* Uses a rocket from the hotbar or offhand when pressing Space + Right Click.
-* Automatically selects rockets in the hotbar.
-* Space Key(trigger) is configurable.
-
-### \[New] Elytra Boost
-
-**(While Flying, Wind Charge in Hand)**
-**\[Hold Jump]**
-
-* When close to the ground, throws a Wind Charge to boost upward.
-* The reflection angle is configurable.
-
----
 
 ## Target Marker
 

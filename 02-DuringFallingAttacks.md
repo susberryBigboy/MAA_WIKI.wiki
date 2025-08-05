@@ -43,7 +43,12 @@
 * Flight speed and attack angle are also important.
 * The speed required is the speed when falling 1.5 blocks.
 * If particles are generated when you press the attack button, the falling speed requirement is met.  
-  [ **See also: Auto Rewear** ](ElytraExtensions)  
+
+### Auto Rewear
+(After Double Tap)  
+* After a double tap, your elytra will be removed, but will automatically rewear after an attack.
+* If you are already wearing elytra before this function is executed, it will not be executed.
+* You can turn this feature on/off with the [M] key during gameplay, or change the tick time it takes to rewear after an attack in the settings screen.  
 
 ### Shield Draining  
 
@@ -54,4 +59,4 @@
 (Required) Stun Slam: On , Shield Draining: On
 
 ---
-[ Attack Assist ](AttackAssist) << [ **Home** ](Home) >> [ During Falling Attacks ](DuringFallingAttacks)
+[ Attack Assist ](01-AttackAssist) << [ **Home** ](Home) >> [ During Falling Attacks ](02-DuringFallingAttacks)
