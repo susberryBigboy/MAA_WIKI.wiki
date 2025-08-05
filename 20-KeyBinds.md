@@ -3,8 +3,8 @@
 ### In Game
 * \[ Ctrl + Jump] : Jump Assist \(on the ground)
 * \[ Ctrl + Use ] : Throw WindCharge \(while falling, player pitch: downward 70-90)
-* \[ Jump + Use] : Use Firework Rocket \(while gliding)
-* \[ Jump ] : Elytra Boost \(while gliding)
+* \[ Jump + Use] : Use Firework Rocket \(while flying)
+* \[ Jump ] : Elytra Boost  \(while flying)
 * \[ Jump + Attack] + \[ Use ] : Recon Quick Attack \(while recon mode)
 * \[ Attack ] : Recon Quick Zoom \(while recon mode)
 * \[ Z ] : Throw an Ender Pearl
