@@ -28,6 +28,9 @@
 * \[ G ] : Shield Draining On/Off
 * \[ L ] : Target Search On/Off
 * \[ J ] : Toggle Jump Mode High/Low
+  
+> **Many of these can also be changed in the settings screen.**  
+> **Disable any unnecessary key binds to suit your play style.**
 
 ---
 [Tips and Tricks](10-TipsAndTricks) << [**Home**](Home)
