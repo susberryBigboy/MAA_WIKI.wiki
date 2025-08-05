@@ -32,24 +32,5 @@ These are referenced in the documentation but are not mandatory:
 ---
 Next [ >> Attack Assist ](01-AttackAssist)
 
-
-
-
-[Attack Assist](01-AttackAssist) << [**Home**](Home) >> [During Falling Attacks](02-DuringFallingAttacks)
-
-
-
-
-
-[ **HDuring Falling Attacks** ](01-AttackAssist)  
-[ **Aim Assist** ](01-AttackAssist)  
-[ **Jump Assist** ](01-AttackAssist)  
-[ **Elytra Extensions** ](01-AttackAssist)  
-[ **Item Use Tweaks** ](01-AttackAssist)  
-[ **Slot Configuration** ](01-AttackAssist)  
-[ **Recon Camera** ](01-AttackAssist)  
-[ **Target Marker** ](01-AttackAssist)  
-[ **Others** ](01-AttackAssist)  
-[ **Tips and Tricks** ](01-AttackAssist)  
-[ **Config Screen** ](01-AttackAssist)  
-[ **Archives** ](01-AttackAssist)  
+### Archives
+[v1.2.5](51-ver1x) / [v2.0](52-ver2x) / [v3.0](53-ver3)
