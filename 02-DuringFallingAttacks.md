@@ -59,4 +59,4 @@
 (Required) Stun Slam: On , Shield Draining: On
 
 ---
-[ Attack Assist ](01-AttackAssist) << [ **Home** ](Home) >> [ During Falling Attacks ](02-DuringFallingAttacks)
+[ Attack Assist ](01-AttackAssist) << [ **Home** ](Home) >> [ Aim Assist ](03-AimAssist)
