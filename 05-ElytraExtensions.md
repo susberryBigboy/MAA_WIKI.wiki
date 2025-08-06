@@ -1,6 +1,6 @@
 ## Elytra Extensions
 
-### \[New] Jump Spam
+### Jump Spam
 
 **\(With Elytra Equipped, Wind Charge in Hand)**
 **\[Hold Jump + Hold Ctrl]**
