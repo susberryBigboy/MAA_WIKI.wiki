@@ -33,5 +33,5 @@
 > **Disable any unnecessary key binds to suit your play style.**
 
 ---
-[Tips and Tricks](10-TipsAndTricks) << [**Home**](Home)
+[Tips and Tricks](10-TipsAndTricks) << [**Home**](Home) >> [Images](21-Images)
 
