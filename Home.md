@@ -2,7 +2,7 @@ Welcome to the Mace Attack Assistance wiki!
 
 
 
-# Mace Attack Assistance 3.1
+# Mace Attack Assistance 3.1 , 3.2beta
 
 > ### Warning:
 > Due to the nature of this mod, using it on servers with anti-cheat systems (e.g. PvP servers) may result in a ban.

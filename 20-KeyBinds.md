@@ -28,10 +28,14 @@
 * \[ G ] : Shield Draining On/Off
 * \[ L ] : Target Search On/Off
 * \[ J ] : Toggle Jump Mode High/Low
+* \[ Alt + T ] : Friend Protection On/Off
+* \[ Ctrl + T ] : Add Friend
+* \[ Shift + T ] : Remove Friend
+* \[ T ] : Friend Manager Screen
   
 > **Many of these can also be changed in the settings screen.**  
 > **Disable any unnecessary key binds to suit your play style.**
 
 ---
-[Tips and Tricks](10-TipsAndTricks) << [**Home**](Home) >> [Images](21-Images)
+[Friend Protection](11-FriendProtection) << [**Home**](Home) >> [Images](21-Images)
 

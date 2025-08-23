@@ -7,4 +7,4 @@
 5. Tilting slightly while Wall Climbing lets you climb diagonally.
 
 ---
-[Target Marker](09-TargetMarker) << [**Home**](Home) >> [Key Binds](20-KeyBinds)
+[Target Marker](09-TargetMarker) << [**Home**](Home) >> [Friend Protection](11-FriendProtection)
