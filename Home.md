@@ -1,20 +1,26 @@
-Welcome to the Mace Attack Assistance wiki!
+# Mace Attack Assistance 4.0
 
+> **MAA is intended for use in single player, LAN, and private servers.**  
+> **To enable full functionality, it must also be installed on the server.**  
+>
 
+### Requires installation on Client and Server.
+**Supported: Fabric 1.21.1(0), 1.21.8**  
+(Other versions are currently being updated.)  
+**Requirements (client side) :**  Cloth Config API , Mod Menu
 
-# Mace Attack Assistance 3.1 , 3.2beta
+### If it is not installed on the server side, the functionality will be limited.
 
-> ### Warning:
-> Due to the nature of this mod, using it on servers with anti-cheat systems (e.g. PvP servers) may result in a ban.
-> This mod is intended for use in private servers, LAN play, and single-player environments.  
-> I created it for enjoying PvP and survival in a private server.
-
-> **Client-side only** — Do **not** install on the server.  
-> **Supported:**  
-> Fabric 1.21.x - 1, 4, 5, 6, 7, 8  
-> Neo Forge 1.21.x - 1, 4, 7, 8  
-> **Requirements:**  Cloth Config API , Mod Menu (fabric)
-
+> **\[ If the target is a player, the following features are disabled. \]**  
+> Attack Assist  
+> Aim Assist  
+> Hot Swap  
+> Stun Slam  
+> Breach Swap  
+> Double Tap  
+> Snapback  
+> Shield Drain  
+**\[ If the target is a mob, all functions are available regardless of installation conditions. \]**
 ---
 
 ## Assumed Equipment (Not Required)
@@ -31,6 +37,3 @@ These are referenced in the documentation but are not mandatory:
 
 ---
 Next >> [Attack Assist](01-AttackAssist)
-
-### Archives
-[v1.2.5](51-ver1x) , [v2.0](52-ver2x) , [v3.0](53-ver3)
