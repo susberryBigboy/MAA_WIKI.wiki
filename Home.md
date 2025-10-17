@@ -1,5 +1,5 @@
 
-# Mace Attack Assistance 4.0 - Coming Soon
+# Mace Attack Assistance 4.0
 
 > **MAA is intended for use in single player, LAN, and private servers.**  
 > **To enable full functionality, it must also be installed on the server.**  
