@@ -18,10 +18,6 @@
 > * Snapback  
 > * Shield Drain  
 > * **\[ If the target is a mob, all functions are available regardless of installation conditions. \]**
-  
-These changes were made to prevent cheating.  
-MAA will only be fully functional if allowed by a server admin and installed on the server.  
-It will still work as before when targeting mobs, taking survival mode into consideration.  
 ---
 
 ## Assumed Equipment (Not Required)
