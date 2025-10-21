@@ -4,7 +4,7 @@
 > **MAA is intended for use in single player, LAN, and private servers.**  
 > **To enable full functionality, it must also be installed on the server.**  
 ### Requires installation on Client and Server.
-**Supported: Fabric 1.21.1(0), 1.21.8**  
+**Supported: Fabric 1.21.1(0), 1.21.4, 1.21.8**  
 (Other versions are currently being updated.)  
 **Requirements (client side) :**  Cloth Config API , Mod Menu  
 ### If it is not installed on the server side, the functionality will be limited.  
