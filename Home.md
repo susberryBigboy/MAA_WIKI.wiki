@@ -1,4 +1,8 @@
 
+# This wiki is outdated.
+### A new version is currently under development.
+### However, the functional descriptions have not changed much, so it should still serve as a useful reference.
+
 # Mace Attack Assistance 4.0
 
 > **MAA is intended for use in single player, LAN, and private servers.**  
